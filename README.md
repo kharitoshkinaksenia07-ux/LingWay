@@ -2,6 +2,10 @@
 
 Дизайн обновлён по [брендбуку](BRANDBOOK.md): Arial, светло-бежевый фон, фирменная бирюзовая палитра и графитовый/белый текст. Изменения применены к HTML/CSS-версии и React-интерфейсу.
 
+Оформление приближено к композиции [VR Concept](https://vrconcept.net/): [описание оформления](LAYOUT.md). Палитра брендбука и Arial сохранены.
+
+[Вид на компьютере](previews/home-desktop.png) · [Вид на телефоне](previews/home-mobile.png)
+
 ## Дизайн всего сайта на HTML и CSS
 
 [Отдельная папка design-html-css](design-html-css) · [Скачать архив только дизайна](LingWay_HTML_CSS.zip).

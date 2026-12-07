@@ -77,9 +77,7 @@ export default function Landing() {
           <p className="hero-kicker">ОТКРЫВАЙТЕ МИР С LINGWAY</p>
           <h1 id="hero-title">
             Английский,
-            <br />с которым
-            <br />
-            <span>мир ближе.</span>
+            <br />с которым <span>мир ближе.</span>
           </h1>
           <p className="hero-description">
             Путешествуйте свободнее. Говорите увереннее.
@@ -152,21 +150,7 @@ export default function Landing() {
         ))}
       </section>
 
-      <section className="stat-grid" aria-label="О LingWay">
-        {[
-          ["8", "ситуаций в путешествии"],
-          ["A1–A2", "для начинающих"],
-          ["0 ₽", "бесплатный проект"],
-          ["2", "темы оформления"],
-        ].map(([value, caption]) => (
-          <div key={caption}>
-            <p>{value}</p>
-            <span>{caption}</span>
-          </div>
-        ))}
-      </section>
-
-      <section className="editorial-section">
+      <section className="editorial-section about-section">
         <div className="section-intro">
           <div>
             <p className="section-kicker">О ПРОЕКТЕ</p>
@@ -222,11 +206,24 @@ export default function Landing() {
                 </div>
               </div>
             ))}
+            <section className="stat-grid" aria-label="О LingWay">
+        {[
+          ["8", "ситуаций в путешествии"],
+          ["A1–A2", "для начинающих"],
+          ["0 ₽", "бесплатный проект"],
+          ["2", "темы оформления"],
+        ].map(([value, caption]) => (
+          <div key={caption}>
+            <p>{value}</p>
+            <span>{caption}</span>
+          </div>
+        ))}
+      </section>
           </div>
         </div>
       </section>
 
-      <section className="editorial-section">
+      <section className="editorial-section workflow-section">
         <div className="section-intro">
           <div>
             <p className="section-kicker">КАК ЭТО РАБОТАЕТ</p>
