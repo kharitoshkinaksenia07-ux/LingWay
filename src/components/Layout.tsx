@@ -32,7 +32,11 @@ function ThemeToggle() {
       aria-pressed={isDark}
       className="theme-button flex size-10 items-center justify-center rounded-lg transition-colors hover:bg-white/10"
     >
-      {isDark ? <SunIcon size={20} /> : <MoonIcon size={20} />}
+      {isDark ? (
+        <SunIcon className="theme-icon theme-icon-sun" size={22} weight="regular" aria-hidden="true" />
+      ) : (
+        <MoonIcon className="theme-icon theme-icon-moon" size={22} weight="regular" aria-hidden="true" />
+      )}
     </button>
   );
 }

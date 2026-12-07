@@ -1221,3 +1221,9 @@ body, button, input, select, textarea { font-family: Arial, sans-serif; }
  .site-footer { margin-top: 72px; }
  .mobile-site-menu { top: 134px; }
 }
+
+/* Inverse mark stays distinct against either dark navigation surface. */
+.dark .site-header .brand-mark rect { fill: var(--core-gray-00); }
+.dark .site-header .brand-mark path { stroke: var(--brand-deep); }
+.dark .site-header .brand-mark circle { fill: var(--brand-deep); }
+.theme-button .theme-icon { width: 22px; height: 22px; flex: none; }

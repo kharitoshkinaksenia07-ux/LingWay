@@ -221,3 +221,13 @@ body, .site, button, input, select, textarea { font-family: Arial, sans-serif; }
  .site .lessonsteps { margin-bottom: 28px; }
  .site .breadcrumbs { margin-bottom: 24px; }
 }
+
+/* Clear logo badge and state-specific vector theme icons. */
+.site .theme-label .theme-icon { width: 22px; height: 22px; flex: none; vertical-align: middle; }
+.site .theme-label .theme-icon-moon { display: inline-block; }
+.site .theme-label .theme-icon-sun { display: none; }
+#theme-switch:checked ~ .site .theme-label .theme-icon-moon { display: none; }
+#theme-switch:checked ~ .site .theme-label .theme-icon-sun { display: inline-block; }
+#theme-switch:checked ~ .site header .logo svg rect { fill: #FFFFFF; }
+#theme-switch:checked ~ .site header .logo svg path { stroke: #16575D; }
+#theme-switch:checked ~ .site header .logo svg circle { fill: #16575D; }
