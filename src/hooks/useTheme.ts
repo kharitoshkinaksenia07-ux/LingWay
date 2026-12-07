@@ -11,7 +11,7 @@ function applyTheme(theme: Theme) {
   document.documentElement.classList.toggle("dark", theme === "dark");
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", theme === "dark" ? "#0c161c" : "#f6f7fb");
+    ?.setAttribute("content", theme === "dark" ? "#222222" : "#F5F5EF");
   window.dispatchEvent(new Event(eventName));
 }
 

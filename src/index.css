@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "@fontsource-variable/manrope";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -8,102 +7,111 @@
    Слой 2. Semantic (ниже): роли, которые меняются между Light и Dark.
    В компонентах используем только семантические токены (bg-surface, text-muted…).
    ========================================================================== */
+/* Brandbook palette and semantic colors. Tints use only palette colors and opacity. */
 :root {
-  /* Reference palette: shared accents, theme-specific surfaces. */
-  --core-gray-00: #ffffff;
-  --core-gray-50: #f5f5ef;
-  --core-gray-750: #2c444d;
-  --core-gray-870: #14242b;
-  --surface: #f6f7fb;
-  --surface-subtle: #eff2f7;
-  --surface-raised: #ffffff;
-  --surface-hover: #edf5f2;
-  --surface-selected: #e5f8f5;
-  --surface-inverted: #16575d;
-  --surface-success: #e5f8f5;
-  --surface-error: #fff0ef;
-  --surface-warning: #fbfbdc;
-  --border: #e3e7e1;
-  --border-strong: #b7c6c2;
-  --border-action: #02989e;
-  --border-success: #02989e;
-  --border-error: #d13f3f;
+  --core-gray-00: #FFFFFF;
+  --core-gray-50: #F5F5EF;
+  --core-gray-750: #545454;
+  --core-gray-870: #222222;
+  --surface: #F5F5EF;
+  --surface-subtle: #F5F5EF;
+  --surface-raised: #FFFFFF;
+  --surface-hover: rgb(0 196 187 / 0.08);
+  --surface-selected: rgb(0 196 187 / 0.12);
+  --surface-inverted: #16575D;
+  --surface-success: rgb(0 196 187 / 0.12);
+  --surface-error: rgb(255 87 87 / 0.12);
+  --surface-warning: rgb(220 220 20 / 0.2);
+  --border: rgb(84 84 84 / 0.24);
+  --border-strong: #545454;
+  --border-action: #02989E;
+  --border-success: #02989E;
+  --border-error: #FF5757;
   --text: #222222;
   --text-muted: #545454;
-  --text-subtle: #626e6a;
-  --text-inverted: #ffffff;
-  --text-on-action: #ffffff;
-  --text-info: #14767b;
-  --text-success: #116f68;
-  --text-error: #b52e2e;
-  --text-warning: #747400;
-  --action: #16575d;
-  --action-hover: #104349;
-  --action-click: #0d373c;
-  --action-disabled: #b3d2ce;
-  --icon: #16575d;
-  --icon-subtle: #626e6a;
-  --focus-ring: #02989e;
+  --text-subtle: #545454;
+  --text-inverted: #FFFFFF;
+  --text-on-action: #FFFFFF;
+  --text-info: #222222;
+  --text-success: #222222;
+  --text-error: #222222;
+  --text-warning: #222222;
+  --action: #16575D;
+  --action-hover: #16575D;
+  --action-click: #16575D;
+  --action-disabled: #545454;
+  --icon: #16575D;
+  --icon-subtle: #545454;
+  --focus-ring: #02989E;
   --overlay: rgb(245 245 239 / 0.72);
   --overlay-strong: rgb(245 245 239 / 0.98);
-  --accent: #00c4bb;
-  --accent-hover: #00ada5;
-  --on-accent: #073b3d;
-  --brand-deep: #16575d;
-  --brand-title: #16575d;
-  --header: #ffffff;
-  --input: #ffffff;
-  --phrase-panel: #f6f7fb;
-  --card-shadow: 0 8px 32px rgb(18 48 59 / 0.035);
-  --utility: #202d30;
-  --on-photo: #ffffff;
-  --photo-muted: #d4e4e5;
-  --button-from: #00b4b0;
-  --button-to: #00d1bf;
+  --accent: #00C4BB;
+  --accent-hover: #02989E;
+  --on-accent: #222222;
+  --brand-deep: #16575D;
+  --brand-title: #222222;
+  --header: #FFFFFF;
+  --input: #FFFFFF;
+  --phrase-panel: #F5F5EF;
+  --card-shadow: 0 8px 32px rgb(34 34 34 / 0.06);
+  --utility: #16575D;
+  --on-photo: #FFFFFF;
+  --photo-muted: #FFFFFF;
+  --button-from: #00C4BB;
+  --button-to: #00C4BB;
+  --brand-graphite: #222222;
+  --brand-gray: #545454;
+  --brand-beige: #F5F5EF;
+  --brand-white: #FFFFFF;
+  --brand-turquoise: #00C4BB;
+  --brand-emerald: #02989E;
+  --brand-dark-teal: #16575D;
+  --brand-mustard: #DCDC14;
+  --brand-coral: #FF5757;
 }
 
 .dark {
-  --surface: #0c161c;
-  --surface-subtle: #203940;
-  --surface-raised: #172830;
-  --surface-hover: #213640;
-  --surface-selected: #1b333a;
-  --surface-inverted: #00bfb6;
-  --surface-success: #143e3d;
-  --surface-error: #542d38;
-  --surface-warning: #383c24;
-  --border: #2c444d;
-  --border-strong: #39535c;
-  --border-action: #00c4bb;
-  --border-success: #62e9de;
-  --border-error: #ff7777;
-  --text: #eaf5f3;
-  --text-muted: #acc0c4;
-  --text-subtle: #9bb5bc;
-  --text-inverted: #073b3d;
-  --text-on-action: #f7ffff;
-  --text-info: #79e7df;
-  --text-success: #86efe3;
-  --text-error: #ffa2a2;
-  --text-warning: #e9e95f;
-  --action: #047d83;
-  --action-hover: #006a71;
-  --action-click: #005b62;
-  --action-disabled: #234048;
-  --icon: #79e7df;
-  --icon-subtle: #9bb5bc;
-  --focus-ring: #62e9de;
-  --overlay: rgb(12 22 28 / 0.72);
-  --overlay-strong: rgb(12 22 28 / 0.98);
-  --brand-title: #79e7df;
-  --header: #14242b;
-  --input: #0f2028;
-  --phrase-panel: #203940;
-  --card-shadow: 0 18px 54px rgb(0 0 0 / 0.2);
+  --surface: #222222;
+  --surface-subtle: #545454;
+  --surface-raised: #16575D;
+  --surface-hover: rgb(0 196 187 / 0.15);
+  --surface-selected: rgb(0 196 187 / 0.18);
+  --surface-inverted: #FFFFFF;
+  --surface-success: rgb(0 196 187 / 0.18);
+  --surface-error: rgb(255 87 87 / 0.18);
+  --surface-warning: rgb(220 220 20 / 0.18);
+  --border: rgb(255 255 255 / 0.28);
+  --border-strong: #FFFFFF;
+  --border-action: #00C4BB;
+  --border-success: #00C4BB;
+  --border-error: #FF5757;
+  --text: #FFFFFF;
+  --text-muted: #FFFFFF;
+  --text-subtle: #FFFFFF;
+  --text-inverted: #222222;
+  --text-on-action: #FFFFFF;
+  --text-info: #FFFFFF;
+  --text-success: #FFFFFF;
+  --text-error: #FFFFFF;
+  --text-warning: #FFFFFF;
+  --action: #16575D;
+  --action-hover: #16575D;
+  --action-click: #16575D;
+  --action-disabled: #545454;
+  --icon: #FFFFFF;
+  --icon-subtle: #FFFFFF;
+  --focus-ring: #00C4BB;
+  --overlay: rgb(34 34 34 / 0.72);
+  --overlay-strong: rgb(34 34 34 / 0.98);
+  --brand-title: #FFFFFF;
+  --header: #222222;
+  --input: #222222;
+  --phrase-panel: #16575D;
+  --card-shadow: 0 18px 54px rgb(34 34 34 / 0.2);
 }
 
 @theme inline {
-  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --font-sans: Arial, sans-serif;
   --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
 
   --color-surface: var(--surface);
@@ -487,7 +495,7 @@ summary {
   border-radius: 10px;
 }
 .site-header {
-  box-shadow: 0 4px 24px rgb(13 45 51 / 0.035);
+  box-shadow: 0 4px 24px rgb(34 34 34 / 0.035);
 }
 .site-nav-link {
   color: var(--text-muted);
@@ -535,8 +543,8 @@ summary {
   inset: 0;
   z-index: -2;
   background:
-    linear-gradient(90deg, rgb(4 24 33 / 0.94), rgb(6 40 48 / 0.72) 48%, rgb(7 40 50 / 0.14)),
-    linear-gradient(0deg, rgb(4 28 35 / 0.55), transparent 70%);
+    linear-gradient(90deg, rgb(21 87 93 / 0.94), rgb(21 87 93 / 0.72) 48%, rgb(21 87 93 / 0.14)),
+    linear-gradient(0deg, rgb(21 87 93 / 0.55), transparent 70%);
 }
 .hero-content {
   position: relative;
@@ -648,7 +656,7 @@ summary {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgb(5 32 39 / 0.55), transparent 70%);
+  background: linear-gradient(0deg, rgb(21 87 93 / 0.55), transparent 70%);
 }
 .scenario-photo img {
   width: 100%;
@@ -778,7 +786,7 @@ summary {
   inset: auto 20px 20px;
   padding: 24px;
   border-radius: 12px;
-  background: rgb(10 43 51 / 0.94);
+  background: rgb(21 87 93 / 0.94);
   color: var(--on-photo);
 }
 .phrase-overlay > p {
@@ -863,9 +871,9 @@ summary {
   z-index: -2;
   background: linear-gradient(
     90deg,
-    rgb(5 32 39 / 0.96),
-    rgb(5 32 39 / 0.72) 55%,
-    rgb(5 32 39 / 0.35)
+    rgb(21 87 93 / 0.96),
+    rgb(21 87 93 / 0.72) 55%,
+    rgb(21 87 93 / 0.35)
   );
 }
 .travel-cta h2 {
@@ -959,8 +967,8 @@ summary {
   }
   .hero-shade {
     background:
-      linear-gradient(90deg, rgb(4 24 33 / 0.91), rgb(6 40 48 / 0.55)),
-      linear-gradient(0deg, rgb(4 28 35 / 0.5), transparent);
+      linear-gradient(90deg, rgb(21 87 93 / 0.91), rgb(21 87 93 / 0.55)),
+      linear-gradient(0deg, rgb(21 87 93 / 0.5), transparent);
   }
   .hero-bottom {
     margin-top: 32px;
@@ -1066,10 +1074,27 @@ summary {
 }
 .brand-inverse {
   --logo-ink: var(--on-photo);
-  --logo-accent: var(--accent);
+  --logo-accent: #FFFFFF;
 }
 @media (max-width: 767px) {
   .brand-word {
     font-size: 23px;
   }
 }
+
+/* Brandbook typography and high-contrast foregrounds. */
+body, button, input, select, textarea { font-family: Arial, sans-serif; }
+.brand-accent, .brand-accent:hover { background-image: none; background-color: var(--accent); color: #222222; }
+.brand-accent:hover { background-color: var(--accent-hover); }
+.hero-content h1, .hero-content h1 span, .hero-kicker, .hero-description,
+.hero-bottom, .hero-bottom p, .hero-bottom span, .hero-destination,
+.hero-destination span, .phrase-overlay, .phrase-overlay span,
+.phrase-overlay .phrase-label, .travel-cta, .travel-cta h2 { color: #FFFFFF; }
+.section-heading, .section-heading span, .stat-grid p, .section-kicker { color: var(--text); }
+.mat-action { border: 1px solid var(--border-action); }
+
+.brand-accent:hover { filter: none; }
+
+.site-footer [class*="opacity-"] { opacity: 1; }
+.site-footer .brand-mark rect { fill: var(--brand-emerald); }
+.site-nav-link.is-active { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--accent); }
