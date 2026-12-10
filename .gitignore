@@ -1,7 +1,13 @@
+# Installed packages and local settings
 node_modules/
-dist/
 .env
 .env.*
 !.env.example
-.DS_Store
+# Runtime databases and SQLite sidecars
+*.db
+*.db-shm
+*.db-wal
+# Local logs and editor files
 *.log
+.DS_Store
+Thumbs.db
